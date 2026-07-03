@@ -4,4 +4,8 @@ A small CSV projection utility for equality filters. It reads a CSV file, keeps 
 
     python -m csvslice data.csv --where status=active --columns id,name
 
-Tests use the standard library unittest runner.
+Tests use the standard library unittest runner:
+
+    python -m unittest discover -s tests
+
+Exit status is 0 on success and 2 on invalid input.
